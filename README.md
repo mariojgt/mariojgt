@@ -1,61 +1,66 @@
 # Mario Tarosso
 
-**Lead Software Engineer & Technical Architect**
+**Lead Software Engineer · AI Engineering · Application Security**
 
-Distributed systems · Cloud infrastructure · Developer tools · Game development
+I lead engineering on AI-driven security products at [Patchstack](https://patchstack.com), which protects websites from known vulnerabilities for customers including Hostinger and GoDaddy. I build production LLM systems with evals and guardrails, design the infrastructure underneath them, and mentor the engineers who build with me.
 
-📍 England, UK · [Portfolio](https://mariojgt.github.io/) · [GitHub](https://github.com/mariojgt) · [LinkedIn](https://www.linkedin.com/in/mariojgt)
+📍 Bournemouth, UK · [Portfolio](https://mariojgt.github.io/) · [LinkedIn](https://www.linkedin.com/in/mariojgt) · [X](https://x.com/mariojgt2)
 
-I build and operate distributed systems at **Patchstack**, working across cloud infrastructure, security automation, and observability.
+---
 
-Outside work, I build tools for other developers: a game engine, a workspace for AI coding agents, and a platform for learning game development.
+## What I do
 
-## Projects
+**AI engineering & LLM systems**
+- Build production LLM features with Claude and OpenAI, orchestrated with LangChain / LangGraph and backed by a vector database
+- Design **evals and guardrails** so model output is measurable, safe and predictable before it reaches customers
+- Architect **MCP servers** that let AI agents run security automation workflows
 
-### [Feather Engine](https://feather-engine.com/)
+**Security engineering**
+- Work on security infrastructure that protects **12,000+ websites** against known vulnerabilities
+- Build **Kafka pipelines** that process security intelligence at scale
+- Shipped **Pulse**, a Patchstack product I built over about a year, from early design to live
 
-An open-source 3D game engine with scene editing, visual scripting, physics, and live collaboration. Built around a local-first workflow, with browser and desktop support.
+**Technical leadership**
+- Own the technical roadmap for my area: scope new projects early and write implementation plans the team builds from
+- Mentor engineers and lead delivery. Modernising our distributed services cut delivery cycles **from six months to two**
+- Set up observability with Prometheus and Grafana so production issues are found before customers report them
 
-**TypeScript · React · Three.js · Rapier · Tauri**
+Previously at **Frontier Developments**, I built and ran AWS backend services for *Planet Zoo* (MySQL, DynamoDB, Redis) on live game infrastructure.
 
-### [Feather Terminal](https://www.featherterminal.com/)
+---
 
-A desktop workspace for running AI coding agents in parallel. Each task gets an isolated Git worktree, with app previews and code review in the same workspace.
+## Featured projects
 
-**AI coding agents · Git worktrees · Local development**
+| Project | What it is | Stack |
+|---|---|---|
+| [**Feather Terminal**](https://www.featherterminal.com/) | Desktop workspace for running AI coding agents in parallel. Each task gets an isolated Git worktree, with previews and code review built in | AI agents · Git worktrees · Tauri |
+| [**qa-recipe**](https://github.com/mariojgt/qa-recipe) | MCP server that lets AI agents run automated browser QA test recipes | MCP · TypeScript |
+| [**TheDevCV**](https://github.com/mariojgt/TheDevCV) | ATS-friendly CV builder for developers, with Claude-powered writing help | React · Supabase · Claude API |
+| [**Feather Engine**](https://feather-engine.com/) | Agentic, browser-based 3D game engine with visual scripting, physics and live collaboration | TypeScript · React · Three.js · Rapier |
+| [**castle**](https://github.com/mariojgt/castle) | Drop-in two-step verification (2FA) for Laravel apps | PHP · Laravel |
+| [**laravel-godmode**](https://github.com/mariojgt/laravel-godmode) | Complete Docker toolkit for Laravel development | Docker · Laravel |
 
-### [The Dev Realm](https://thedevrealm.com/)
+I also run **[The Dev Realm](https://thedevrealm.com/)**, an education platform and YouTube channel for indie game developers.
 
-My game development education platform: Unreal Engine courses, tutorials, downloadable resources, and tools for indie developers.
+---
 
-**Unreal Engine · Education · Open source**
-
-## Engineering Work
-
-At **Patchstack**, I work on security infrastructure supporting **12,000+ websites**. My work includes:
-
-- Modernising distributed services, reducing delivery cycles from **six months to two**.
-- Architecting **MCP servers** for AI-driven security automation.
-- Designing observability infrastructure with **Prometheus and Grafana**.
-- Building **Kafka-based pipelines** for security intelligence processing.
-
-Previously, at **Frontier Developments**, I built and maintained AWS backend services for **Planet Zoo**, working with MySQL, DynamoDB, and Redis on live game infrastructure.
-
-## Technical Stack
+## Tech stack
 
 | Area | Technologies |
-| --- | --- |
-| Backend | TypeScript, Node.js, PHP, Laravel, Python |
-| Frontend | React, Vue, Nuxt |
-| Cloud & delivery | AWS, Docker, Kubernetes, Terraform, GitHub Actions |
-| Data & messaging | MySQL, DynamoDB, Redis, Kafka, Meilisearch |
-| Observability | Prometheus, Grafana, distributed tracing |
-| Games & desktop | Unreal Engine, Three.js, Tauri |
+|---|---|
+| **AI / LLM** | Claude, OpenAI, LangChain, LangGraph, MCP, vector databases, evals & guardrails |
+| **Security** | Vulnerability intelligence pipelines, WAF tooling, 2FA / auth, secure SDLC |
+| **Backend** | TypeScript, Node.js, Python, PHP, Laravel |
+| **Frontend** | React, Vue, Nuxt |
+| **Cloud & delivery** | AWS, Docker, Kubernetes, Terraform, GitHub Actions |
+| **Data & messaging** | MySQL, DynamoDB, Redis, Kafka, Meilisearch, Supabase |
+| **Observability** | Prometheus, Grafana, distributed tracing |
+| **Games & desktop** | Three.js, Unreal Engine, Tauri, Rust (learning) |
 
-Currently learning **Rust**.
+---
 
-## Interests
+## Open to
 
-I’m particularly interested in how AI agents fit into everyday development, how to make distributed systems easier to debug, and how to keep live services reliable under load.
+**AI Engineering Lead**, **Staff/Lead AI Engineer**, **Security Engineering Lead** and **Engineering Manager** roles, remote or hybrid (UK / Spain / EU).
 
-Game development is where I experiment with those ideas—and usually find another tool I want to build.
+📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/mariojgt)
