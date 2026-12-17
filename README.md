@@ -35,7 +35,7 @@ Previously at **Frontier Developments**, I built and ran AWS backend services fo
 |---|---|---|
 | [**Feather Terminal**](https://www.featherterminal.com/) | Desktop workspace for running AI coding agents in parallel. Each task gets an isolated Git worktree, with previews and code review built in | AI agents · Git worktrees · Tauri |
 | [**qa-recipe**](https://github.com/mariojgt/qa-recipe) | MCP server that lets AI agents run automated browser QA test recipes | MCP · TypeScript |
-| [**TheDevCV**](https://github.com/mariojgt/TheDevCV) | ATS-friendly CV builder for developers, with Claude-powered writing help | React · Supabase · Claude API |
+| [**TheDevCV**](https://github.com/mariojgt/TheDevCV) | Self-hosted, ATS-friendly CV builder for developers, with Claude-powered writing, job-description matching and an MCP server | React · Claude API · MCP |
 | [**Feather Engine**](https://feather-engine.com/) | Agentic, browser-based 3D game engine with visual scripting, physics and live collaboration | TypeScript · React · Three.js · Rapier |
 | [**castle**](https://github.com/mariojgt/castle) | Drop-in two-step verification (2FA) for Laravel apps | PHP · Laravel |
 | [**laravel-godmode**](https://github.com/mariojgt/laravel-godmode) | Complete Docker toolkit for Laravel development | Docker · Laravel |
