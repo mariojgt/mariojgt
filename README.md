@@ -1,8 +1,8 @@
 # Mario Tarosso
 
-**Lead Software Engineer · AI Engineering · Application Security**
+**AI Engineer · Application Security · Engineering Leadership**
 
-I lead engineering on AI-driven security products at [Patchstack](https://patchstack.com), which protects websites from known vulnerabilities for customers including Hostinger and GoDaddy. I build production LLM systems with evals and guardrails, design the infrastructure underneath them, and mentor the engineers who build with me.
+I work on AI-driven security products at [Patchstack](https://patchstack.com), which protects websites from known vulnerabilities for customers including Hostinger and GoDaddy. I build production LLM systems with evals and guardrails, design the infrastructure underneath them, and mentor the engineers who build with me.
 
 📍 Bournemouth, UK · [Portfolio](https://mariojgt.github.io/) · [LinkedIn](https://www.linkedin.com/in/mariojgt) · [X](https://x.com/mariojgt2)
 
